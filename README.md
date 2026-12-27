@@ -29,9 +29,19 @@ Changes from the tutorial program:
 3. Type `make`.
 4. Type `./simple` or `./simple2`.
 
+## Screenshots
+
+[`simple.cpp`](simple.cpp) draws the torus in one window and puts the GLUI controls in a separate window:
+
+![simple: a solid torus with a separate GLUI window for the Wireframe checkbox and the Segments spinner](doc/simple.png)
+
+[`simple2.cpp`](simple2.cpp) puts the GLUI controls in a subwindow at the top of the drawing window. In this screenshot, "Wireframe" is on:
+
+![simple2: a wireframe torus below a GLUI subwindow with a checkbox, a spinner, a listbox, radio buttons, a Quit button and a rotation control](doc/simple2.png)
+
 ## Known limitations
 
-- The Linux settings in the makefile are not tested. The macOS build was tested with GLUI 2.37.
+- The Linux settings in the makefile are not tested. Both programs were built and run on macOS with GLUI 2.37.
 - In `simple2.cpp`, the listbox, the radio buttons and the rotation control do not change the drawing.
 
 ## Credits
